@@ -10,11 +10,15 @@
 ## Phase 0 - Setup and Preparation
 
 ### 1. Development Environment
-- Git:
-- GCC:
-- GDB:
-- STM32CubeIDE:
-- Minicom:
+- Git: Installed and configured
+- GCC: Installed and verified
+- GDB: Installed and verified
+- STM32CubeIDE: Installed
+- Minicom: Version 2.8 installed 
+-
+
+
+-
 
 ### 2. Hardware Documentation
 - Datasheet:
@@ -23,7 +27,15 @@
 - Errata:
 
 ### 3. Concepts Learned
-- 
+- - Electrical safety and ESD precautions
+- STM32F103C8T6 architecture and specifications
+- MCU pinout and power pins
+- Reset and boot configuration
+- HSE and LSE clocks
+- SWD programming and debugging
+- Blue Pill voltage regulation
+- Active-LOW LED operation
+- Git and GitHub workflow
 
 ### 4. Commands Practised
 - 
@@ -93,3 +105,36 @@ What actually happened?
 What should I investigate or change?
 
 ---
+## Physical Board Identification
+
+Board: STM32 Blue Pill
+MCU: STM32F103C8T6
+Architecture: ARM Cortex-M3
+USB Connector: Micro-USB
+
+### Identified Components and Pins
+- Onboard Power LED: Present
+- User LED: PC13
+- Reset Button: Present
+- SWDIO: PA13
+- SWCLK: PA14
+- 3.3V Pin: Present
+- GND Pin: Present
+- BOOT0 Jumper: Present
+- BOOT1 Jumper: Present
+
+Board photograph: Not available.
+Identification based on physical inspection.
+## Physical Board Identification
+
+- Board: STM32 Blue Pill
+- MCU: STM32F103C8T6
+- USB: Micro-USB
+- Power LED: Present
+- User LED: PC13
+- Reset button: Present
+- SWDIO: PA13
+- SWCLK: PA14
+- 3.3V and GND pins: Identified
+- BOOT0 and BOOT1 jumpers: Identified
+- Board photograph: Unavailable
