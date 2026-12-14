@@ -74,3 +74,22 @@
 - GDB
 - STM32CubeIDE
 - Minicom 2.8
+## Engineering Experiment Log
+
+For every practical experiment, follow this format:
+
+### Experiment Name:
+
+**1. Hypothesis:**
+What do I expect to happen?
+
+**2. Measurement:**
+What did I observe or measure?
+
+**3. Result:**
+What actually happened?
+
+**4. Next Action:**
+What should I investigate or change?
+
+---
