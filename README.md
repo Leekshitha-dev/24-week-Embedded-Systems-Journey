@@ -25,12 +25,21 @@ This repository documents my 24-week journey of learning and practicing Embedded
 - Linux
 - FreeRTOS
 
-## Progress
-- [x] Development environment setup
-- [x] Git and GitHub setup
-- [ ] ARM architecture
-- [ ] Bare-metal programming
-- [ ] Communication protocols
-- [ ] Debugging
-- [ ] FreeRTOS
-- [ ] Final embedded project
+## 24-Week Roadmap Progress
+
+### Phase 0 – Setup and Preparation
+- [x] Install and verify development tools
+- [x] Install STM32CubeIDE
+- [x] Configure Git and GitHub
+- [x] Create GitHub repository
+- [x] Study STM32F103C8T6 datasheet
+- [x] Study reference manual and programming manual
+- [x] Review device errata
+- [x] Learn electrical and ESD safety
+- [x] Study MCU pinout and Blue Pill schematic
+- [x] Create lab notes and experiment log
+- [x] Document physical board identification
+- [ ] Board photograph
+
+### Current Status
+Phase 0 – Final verification pending.
