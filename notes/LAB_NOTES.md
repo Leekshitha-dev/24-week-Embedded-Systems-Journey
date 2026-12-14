@@ -33,3 +33,44 @@
 
 ### 6. Questions to Revisit
 - 
+## Phase 0 - Learning Progress
+
+### STM32F103C8T6 Specifications
+- Core: ARM Cortex-M3
+- Maximum clock frequency: 72 MHz
+- Flash: 64 KB
+- SRAM: 20 KB
+- Operating voltage: 2.0V - 3.6V
+
+### MCU Pinout
+- GPIO pins: PA0, PA1, PB0, etc.
+- VDD: Digital supply
+- VSS: Ground
+- VDDA: Analog supply
+- VSSA: Analog ground
+- NRST: Active-low reset
+- BOOT0: Boot mode selection
+- OSC_IN / OSC_OUT: External oscillator
+- PA13: SWDIO
+- PA14: SWCLK
+
+### Blue Pill Board Concepts
+- Voltage regulator: Provides 3.3V supply
+- HSE crystal: Commonly 8 MHz
+- LSE crystal: Commonly 32.768 kHz
+- Reset circuit
+- BOOT0/BOOT1 configuration
+- SWD programming interface
+
+### Technical Documentation
+- Datasheet: Specifications and pin information
+- Reference Manual: Peripheral configuration
+- Programming Manual: Cortex-M3 processor details
+- Errata: Known device limitations
+
+### Tools Installed
+- Git
+- GCC
+- GDB
+- STM32CubeIDE
+- Minicom 2.8
