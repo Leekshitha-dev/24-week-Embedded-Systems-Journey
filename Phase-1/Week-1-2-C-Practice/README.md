@@ -5,14 +5,13 @@ as part of my 24-week Embedded Systems learning roadmap.
 
 ## Planned Exercises
 
-1. Min-Max Calculator
-2. Frequency Counter
-3. String Reversal
-4. Implement strlen()
-5. Implement strcmp()
-6. Matrix Operations
-7. Simple Command-Line Parser
-
+1. Simple Command-Line Parser
+2. Min-Max Calculator
+3. Frequency Counter
+4. String Reversal
+5. Implement strlen()
+6. Implement strcmp()
+7. Matrix Operations
 ## Learning Focus
 
 - C fundamentals
